@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 98%;
+  --foreground: 240 10% 4%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 4%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 10% 4%;
+  --primary: 357 92% 47%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 38% 92%;
+  --secondary-foreground: 240 10% 4%;
+  --muted: 220 15% 91%;
+  --muted-foreground: 230 12% 36%;
+  --accent: 45 92% 54%;
+  --accent-foreground: 240 10% 4%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 15% 82%;
+  --input: 220 15% 82%;
+  --ring: 357 92% 47%;
+  --radius: 0.5rem;
+}
+
+.dark {
+  --background: 230 20% 5%;
+  --foreground: 0 0% 98%;
+  --card: 230 19% 9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 230 19% 8%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 357 92% 47%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 218 22% 17%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 220 16% 15%;
+  --muted-foreground: 226 16% 72%;
+  --accent: 45 92% 54%;
+  --accent-foreground: 230 20% 5%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 220 16% 18%;
+  --input: 220 16% 18%;
+  --ring: 357 92% 47%;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply min-h-screen bg-background text-foreground antialiased;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(229, 9, 20, 0.18), transparent 28rem),
+    radial-gradient(circle at 90% 0%, rgba(245, 158, 11, 0.1), transparent 25rem),
+    hsl(var(--background));
+}
+
+::selection {
+  background: hsl(var(--primary));
+  color: white;
+}
+
+.glass {
+  @apply border border-white/10 bg-white/10 shadow-glass backdrop-blur-xl dark:bg-black/25;
+}
+
+.poster-shimmer {
+  background: linear-gradient(90deg, hsl(var(--muted)) 0%, rgba(255, 255, 255, 0.28) 50%, hsl(var(--muted)) 100%);
+  background-size: 700px 100%;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

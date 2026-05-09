@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#09090b"/>
+  <rect x="180" y="150" width="920" height="420" rx="24" fill="#18181b"/>
+  <path fill="#e50914" d="M580 285v150l130-75-130-75Z"/>
+  <text x="640" y="620" fill="#a1a1aa" font-family="Arial" font-size="34" text-anchor="middle">CineVault</text>
+</svg>

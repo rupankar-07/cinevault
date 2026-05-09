@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="750" viewBox="0 0 500 750">
+  <rect width="500" height="750" fill="#18181b"/>
+  <rect x="70" y="110" width="360" height="530" rx="18" fill="#27272a"/>
+  <path fill="#e50914" d="M210 315v120l100-60-100-60Z"/>
+  <text x="250" y="682" fill="#a1a1aa" font-family="Arial" font-size="28" text-anchor="middle">No poster</text>
+</svg>
